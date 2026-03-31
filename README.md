@@ -1,6 +1,4 @@
-# Stock-Price-Direcyion-Prediction-Using-ML-Model
-Stock market prediction model that forecasts whether the next trading day’s closing price will increase or decrease using Python and ML models.
-# Stock Price Direction Prediction using Machine Learning
+# Stock Price Direction Prediction using Machine Learning Model
 
 ## Project Overview
 This project predicts whether a stock price will increase or decrease on the next trading day using historical market data and machine learning models.
